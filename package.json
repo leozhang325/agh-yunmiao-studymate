@@ -1,0 +1,36 @@
+{
+  "name": "@leozhang325/yunmiao-studymate",
+  "version": "2.1.0",
+  "description": "StudyMate learning skills and lesson engine for AGH.",
+  "type": "module",
+  "exports": "./index.mjs",
+  "license": "MIT",
+  "author": "Cattofu",
+  "keywords": [
+    "agh",
+    "studymate",
+    "learning",
+    "education"
+  ],
+  "agnes": {
+    "plugins": [
+      {
+        "name": "@yunmiao/studymate",
+        "title": "StudyMate",
+        "description": "StudyMate learning skills and lesson engine.",
+        "author": "Cattofu",
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools"
+        ]
+      }
+    ],
+    "provides": [
+      "tool"
+    ]
+  },
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  }
+}
